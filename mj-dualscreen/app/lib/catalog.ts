@@ -7,7 +7,7 @@ export const hubScenarios = [
   { id: "sortie-de-service", name: "Sortie de service" },
   { id: "tout-le-monde-monte-meridien-3", name: "Tout le monde monte — Le siège de Méridien", file: "tout-le-monde-monte.mjscreen?edition=meridien-3" },
   { id: "avant-vingt-deux-heures-sous-couverture", name: "Avant vingt-deux heures — Sous couverture", file: "avant-vingt-deux-heures.mjscreen?edition=sous-couverture" },
-  { id: "safari-humain-verrieres", name: "Vous avez accepté les conditions — Safari humain", file: "safari-humain.mjscreen?edition=verrieres" },
+  { id: "safari-humain-portraits", name: "Vous avez accepté les conditions — Safari humain", file: "safari-humain.mjscreen?edition=portraits" },
 ];
 
 export async function openHubScenario(entry: typeof hubScenarios[number], existingScenarios: Scenario[]) {

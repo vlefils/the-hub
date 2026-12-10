@@ -22,6 +22,8 @@
 
 ## 01 · Trois photos achetées
 
+![Les trois portraits transmis par Killswitch](images/trois-cibles.jpg)
+
 > Trois photos prises sur le même fond couleur pêche. Sur la première, un type a gardé son bonnet. Sur la deuxième, une femme en tailleur regarde déjà ailleurs. Sur la troisième, une jeune femme éclate de rire, les yeux fermés. Dans le coin de chaque photo, quelqu’un a remplacé le nom par un prix. La voix de Killswitch arrive après les images. « Ce sont les photos qu’ils ont achetées. Maintenant, vous aussi, vous savez à quoi ils ressemblent. Ramenez-les vivants. »
 
 **À donner d’emblée.** Le reçu de vente indique les trois réservations dans l’ordre du tableau de conduite. Abel Sorne, 44 ans, a été repéré au quai des étals. Édith Varenne, 52 ans, a réservé une cabine confidentielle aux Verrières. Nina Bel, 26 ans, a un bon de retrait au vestiaire du pavillon. Les acheteurs ont payé Velvet pour les trois portraits. Les pièces qui permettraient de comprendre comment les noms ont abouti là manquent au reçu.

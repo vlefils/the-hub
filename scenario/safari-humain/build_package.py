@@ -9,7 +9,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parents[1] / "mj-dualscreen/scenarios/safari-humain.mjscreen"
 TITLE = "Vous avez accepté les conditions — Safari humain"
-EDITION = "2026-12-10T14:00:00Z"
+EDITION = "2026-12-10T18:00:00Z"
 VIEW = {"zoom": 1, "x": 0, "y": 0}
 MEDIA = re.compile(r"!\[([^\]\n]+)\]\((images/[^)]+)\)|^\[plan-[\w-]+\]: (images/\S+) \"([^\"\n]+)\"$", re.M)
 
@@ -51,7 +51,8 @@ def build():
                            activeMapId=None, galleryAssetIds=gallery, activeImageId=None,
                            imageViewports={}, panelVisible=True, panelWidth=38,
                            outsideRevealed=True, zones=[], strokes=[], viewport=VIEW, updatedAt=EDITION))
-    assert len(scenes) == 6 and len(assets) == 9
+    assert len(scenes) == 6 and len(assets) == 10
+    assert scenes[1]["galleryAssetIds"] == ["safari-trois-cibles"]
     assert [(len(s["maps"]), len(s["galleryAssetIds"])) for s in scenes[2:5]] == [(1, 2)] * 3
     manifest = dict(format="ecran-du-mj", version=1, exportedAt=EDITION,
                     scenario=dict(name=TITLE, lastSceneId=scenes[0]["id"]),
