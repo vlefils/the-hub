@@ -2,7 +2,9 @@
 
 Depuis **Outils → MJ Dualscreen**, le MJ peut lire un chapitre, préparer ses plans et ouvrir la fenêtre **Écran joueurs** sur un second écran. Les deux fenêtres utilisent le même navigateur.
 
-Le menu **Scénario** contient **La Troisième Mi-Temps**, **Sortie de service**, **Tout le monde monte** et **Avant vingt-deux heures**. Sur une table neuve, la console ouvre La Troisième Mi-Temps. Chaque aventure se charge depuis le site à sa première ouverture. Les textes, images, modifications, brouillard et dernier chapitre restent ensuite dans IndexedDB sur cet appareil. Supprimer une copie locale permet de rouvrir l’original depuis le menu. **Importer** et **Gérer → Exporter ce scénario** permettent de transférer une partie entre navigateurs.
+Le menu **Scénario** contient **La Troisième Mi-Temps**, **Sortie de service**, **Tout le monde monte**, **Avant vingt-deux heures** et **Vous avez accepté les conditions — Safari humain**. Sur une table neuve, la console ouvre La Troisième Mi-Temps. Chaque aventure se charge depuis le site à sa première ouverture. Les textes, images, modifications, brouillard et dernier chapitre restent ensuite dans IndexedDB sur cet appareil. Supprimer une copie locale permet de rouvrir l’original depuis le menu. **Importer** et **Gérer → Exporter ce scénario** permettent de transférer une partie entre navigateurs.
+
+Dans **Safari humain**, les Camtards reçoivent trois portraits. La séance peut se terminer sur leur décision aux Verrières ou se poursuivre au pavillon. Chaque rencontre dispose de deux illustrations à projeter séparément et d’un plan quadrillé. Les [fiches de table et pièces à découper](scenarios/safari-humain-fiches.pdf) sont aussi accessibles depuis le premier chapitre. Une partie commencée avec l’édition précédente se retrouve dans **Mes scénarios**.
 
 **Avant vingt-deux heures — Sous couverture** met en scène trois crews du Hub déguisées en personnel de l’hôtel Velvet. La première interrompt l’entretien avec le général. Les copies des éditions précédentes sont accessibles dans **Mes scénarios**.
 
